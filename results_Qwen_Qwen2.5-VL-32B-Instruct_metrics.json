@@ -1,0 +1,6 @@
+{
+  "overall_accuracy": 0.6473214285714286,
+  "total_samples": 224,
+  "correct_samples": 145,
+  "accuracy_math-targeted-vqa": 0.6473214285714286
+}
