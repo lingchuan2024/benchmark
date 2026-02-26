@@ -1,0 +1,16 @@
+# Secrets
+secrets.sh
+
+# Python
+__pycache__/
+*.pyc
+
+# Data
+data/images/
+
+# Results
+results_*.csv
+results_*.json
+
+# System
+.DS_Store

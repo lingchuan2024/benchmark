@@ -1,8 +1,14 @@
 # SiliconFlow Benchmark Script
 # API Key Source: https://cloud.siliconflow.cn/account/ak
 
-# Replace with your actual API Key
-export SILICON_KEY="sk-mljosxppvdlsktmguprlnkfoseboaoegasoimzioukamrtgg"
+# Load API Key from secrets.sh to avoid committing it to Git
+if [ -f "secrets.sh" ]; then
+    source secrets.sh
+else
+    # Fallback or placeholder if secrets.sh is missing
+    # export SILICON_KEY="your-key-here"
+    echo "⚠️  Warning: secrets.sh not found. Please ensure SILICON_KEY is set."
+fi
 
 # Define the 7 models to evaluate
 # These models are selected to be similar in capability (VL) and widely used.
